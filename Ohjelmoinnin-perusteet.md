@@ -1,4 +1,4 @@
-Tänne julkaistaan ohjelmoinnin perusteisiin liittyvää kirjallisuutta ja nettilinkkejä.
+Tälle sivulle on koottu ohjelmoinnin perusteisiin liittyvää kirjallisuutta ja nettilinkkejä.
 
 ### Kirjallisuutta
 
