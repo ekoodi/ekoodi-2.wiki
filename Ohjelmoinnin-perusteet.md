@@ -1,5 +1,13 @@
 Tälle sivulle on koottu ohjelmoinnin perusteisiin liittyvää kirjallisuutta ja nettilinkkejä.
 
+### Microsoft C# dokumentaatio
+
+[C# Guide](https://docs.microsoft.com/en-us/dotnet/csharp/index) 
+
+[C# Programming Guide](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/index) 
+
+[C# Reference](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/index) 
+
 ### Kirjallisuutta
 
 Tekijä(t): Marshall, Donis
@@ -39,8 +47,6 @@ Wikipedia: [C# syntaksi](https://en.wikipedia.org/wiki/C_Sharp_syntax)
 [Programming in C# Jump Start](https://mva.microsoft.com/en-us/training-courses/programming-in-c-jump-start-14254?l=j0iuozSfB_6900115888)
 
 [Programming in C# Jump Start](https://channel9.msdn.com/Series/Programming-in-C-Jump-Start)
- 
-[Introduction to ASP.NET MVC](https://mva.microsoft.com/en-us/training-courses/introduction-to-asp-net-mvc-8322?l=nKZwZ8Zy_3504984382)
 
 ### Muita verkkosivuja syntaksin opiskeluun
 [Tutorialspoint/C#](https://www.tutorialspoint.com/csharp/) 
