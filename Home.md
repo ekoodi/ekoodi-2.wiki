@@ -1,1 +1,1 @@
-# Tervetuloa Ekoodi-ohjelmointikoulutuksen wikiin!
+# Tervetuloa Ekoodi-ohjelmointikoulutuksen Wikiin!
