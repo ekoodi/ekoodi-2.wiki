@@ -43,8 +43,9 @@ Wikipedia: [C# syntaksi](https://en.wikipedia.org/wiki/C_Sharp_syntax)
 [Introduction to ASP.NET MVC](https://mva.microsoft.com/en-us/training-courses/introduction-to-asp-net-mvc-8322?l=nKZwZ8Zy_3504984382)
 
 ### Muita verkkosivuja syntaksin opiskeluun
-[Tutorialspoint/C#](https://www.tutorialspoint.com/csharp/)
+[Tutorialspoint/C#](https://www.tutorialspoint.com/csharp/) 
 
-[Tutorialspoint/ASP.NET](https://www.tutorialspoint.com/asp.net/)
+[.NET Tutorials/C#](http://csharp.net-tutorials.com/) 
 
-[Tutorialspoint/MVC](http://www.tutorialspoint.com/asp.net_mvc/)
+[w3resource/C# Sharp Exercises](http://www.w3resource.com/csharp-exercises/) 
+
