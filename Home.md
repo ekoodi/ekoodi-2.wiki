@@ -1,0 +1,1 @@
+# Tervetuloa Ekoodi-ohjelmointikoulutuksen wikiin!
