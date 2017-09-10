@@ -8,6 +8,10 @@ Tälle sivulle on koottu ohjelmoinnin perusteisiin liittyvää kirjallisuutta ja
 
 [C# Reference](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/index) 
 
+### Muita C# -tutoriaaleja
+
+[Csharp.net](http://csharp.net-tutorials.com/)
+
 ### Kirjallisuutta
 
 Tekijä(t): Marshall, Donis
