@@ -10,7 +10,11 @@ Tälle sivulle on koottu ohjelmoinnin perusteisiin liittyvää kirjallisuutta ja
 
 ### Muita C# -tutoriaaleja
 
-[Csharp.net](http://csharp.net-tutorials.com/)
+[.NET Tutorials/C#](http://csharp.net-tutorials.com/) 
+
+[Tutorialspoint/C#](https://www.tutorialspoint.com/csharp/) 
+
+[w3resource/C# Sharp Exercises](http://www.w3resource.com/csharp-exercises/) 
 
 ### Kirjallisuutta
 
@@ -51,11 +55,4 @@ Wikipedia: [C# syntaksi](https://en.wikipedia.org/wiki/C_Sharp_syntax)
 [Programming in C# Jump Start](https://mva.microsoft.com/en-us/training-courses/programming-in-c-jump-start-14254?l=j0iuozSfB_6900115888)
 
 [Programming in C# Jump Start](https://channel9.msdn.com/Series/Programming-in-C-Jump-Start)
-
-### Muita verkkosivuja syntaksin opiskeluun
-[Tutorialspoint/C#](https://www.tutorialspoint.com/csharp/) 
-
-[.NET Tutorials/C#](http://csharp.net-tutorials.com/) 
-
-[w3resource/C# Sharp Exercises](http://www.w3resource.com/csharp-exercises/) 
 
