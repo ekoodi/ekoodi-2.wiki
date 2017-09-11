@@ -9,6 +9,8 @@ Tällä sivulla esitellään EKOODI-ohjelmointikoulutuksessa käytettävät työ
 ### FlowDock
 
 * FlowDock https://www.flowdock.com
+Kutsu flowdockiin:
+https://www.flowdock.com/invitations/e7ddac89849180bb5b4e2eefe0b821b681e0f148
 
 ### Apuohjelmat
 * Atom  https://atom.io/
