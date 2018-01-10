@@ -6,6 +6,7 @@ Tällä sivulla esitellään EKOODI-ohjelmointikoulutuksessa käytettävät työ
 * TortoiseGit https://tortoisegit.org/
 * VisualStudio  https://www.visualstudio.com/
 * Jira  https://web2.saimia.fi/jira/ (katso myös https://www.atlassian.com/software/jira)
+* Confluence https://web2.saimia.fi/confluence/ (katso myös https://www.atlassian.com/software/confluence)
 
 ### FlowDock
 
