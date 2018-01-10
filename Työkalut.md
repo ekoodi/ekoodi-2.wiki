@@ -5,6 +5,7 @@ Tällä sivulla esitellään EKOODI-ohjelmointikoulutuksessa käytettävät työ
 * GIT .gitignore templates https://github.com/github/gitignore
 * TortoiseGit https://tortoisegit.org/
 * VisualStudio  https://www.visualstudio.com/
+* Jira  https://web2.saimia.fi/jira/ (katso myös https://www.atlassian.com/software/jira)
 
 ### FlowDock
 
